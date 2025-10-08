@@ -1,0 +1,246 @@
+{
+  "main": {
+    "id": "88dc3a711a61af82",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a35692485c09a71",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9720f89bf67bdb44",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning/Machine Learning.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Machine Learning"
+            }
+          },
+          {
+            "id": "708569c2bc98359b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Supervised.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Supervised"
+            }
+          },
+          {
+            "id": "a49660d29a8f7a34",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Classification"
+            }
+          },
+          {
+            "id": "70d10f883408e2de",
+            "type": "leaf",
+            "state": {
+              "type": "mindmap-view",
+              "state": {
+                "file": "Machine Learning/Mind 2025-10-08 13.55.01.mindmap.md"
+              },
+              "icon": "lucide-file",
+              "title": "Mind 2025-10-08 13.55.01.mindmap"
+            }
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "05d4a5a263e531d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1de7c4bf0c57559c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Classification"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0979388ec79ba735",
+    "type": "split",
+    "children": [
+      {
+        "id": "dd27c7648f50bb65",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "82156915a1a82a2f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ca7152a83618017b",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "fe085e1c2352b120",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "f5e931072359a518",
+    "type": "split",
+    "children": [
+      {
+        "id": "e8479be28ebc59ea",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4386d984e2f434d3",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for Classification"
+            }
+          },
+          {
+            "id": "94ebbb295c7147c6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Classification"
+            }
+          },
+          {
+            "id": "d827d1348c63204c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "35cf44b113f3a66e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of Classification"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "1de7c4bf0c57559c",
+  "lastOpenFiles": [
+    "Machine Learning/Types of Learning/Supervised Learning/Classification.md",
+    "Machine Learning/Types of Learning/Supervised Learning/Supervised.md",
+    "Machine Learning/Mind 2025-10-08 13.55.01.mindmap.md",
+    "Machine Learning/Machine Learning.md",
+    "Machine Learning/Types of Learning/Unsupervised Learning",
+    "Machine Learning/Types of Learning/Supervised Learning",
+    "Machine Learning/Types of Learning",
+    "Untitled.base",
+    "Welcome.md",
+    "Machine Learning"
+  ]
+}
